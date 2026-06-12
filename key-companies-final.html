@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Key Companies — Print, Signs & Graphics</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1B3A5C;--navy2:#0F2640;--navy3:#091A2E;
+  --blue:#2563A8;--blue2:#1A4F8A;--bluel:#4A9FD4;
+  --lime:#8DC63F;
+  --bg:#F4F6F8;--bg2:#EBF0F5;--white:#fff;
+  --text:#1A2530;--muted:#556070;--subtle:#8A9BAC;
+  --border:#D8E2EC;--borderl:#E8EEF4;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--text);background:#fff;-webkit-font-smoothing:antialiased}
+img{display:block}
+a{text-decoration:none;color:inherit}
+
+/* ── UTILITY BAR ── */
+.ubar{background:#1E2B38;color:#8A9BAC;font-size:12px;padding:0 40px;height:34px;display:flex;align-items:center;justify-content:space-between}
+.ubar-r{display:flex;align-items:center;gap:22px}
+.ubar-r a{color:#8A9BAC;transition:color .15s}.ubar-r a:hover{color:#fff}
+.ubar-phone{display:flex;align-items:center;gap:5px;font-weight:500}
+.ubar-phone svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2}
+
+/* ── NAV ── */
+.nav{background:#fff;border-bottom:1px solid var(--borderl);padding:0 40px;height:74px;display:flex;align-items:center;justify-content:space-between;gap:10px;position:sticky;top:0;z-index:500;box-shadow:0 1px 6px rgba(0,0,0,.07)}
+.logo{display:flex;align-items:center;gap:0;flex-shrink:0;cursor:pointer}
+.logo-mark{display:block}
+.navlinks{display:flex;align-items:center;flex:1;justify-content:center}
+.ni{padding:10px 11px;font-size:12.5px;font-weight:600;color:var(--text);cursor:pointer;display:flex;align-items:center;gap:3px;white-space:nowrap;transition:color .15s;letter-spacing:.1px}
+.ni:hover{color:var(--blue)}
+.ni svg{width:9px;height:9px;stroke:currentColor;fill:none;stroke-width:2.5;margin-top:1px}
+.ni.cta{color:var(--navy);font-weight:800}
+.nav-icons{display:flex;align-items:center;gap:2px;flex-shrink:0}
+.nicon{width:36px;height:36px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--muted);border-radius:6px;transition:all .15s;position:relative}
+.nicon:hover{color:var(--navy);background:var(--bg)}
+.nicon svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8}
+.cart-badge{position:absolute;top:4px;right:4px;width:16px;height:16px;background:var(--blue);border-radius:50%;font-size:9px;font-weight:800;color:#fff;display:flex;align-items:center;justify-content:center}
+
+/* ── HERO ── */
+.hero{position:relative;height:480px;overflow:hidden;background:var(--navy3);display:grid;grid-template-columns:1fr 1fr}
+.hero-left{position:relative;z-index:2;padding:60px 48px 48px;display:flex;flex-direction:column;justify-content:flex-start}
+.hero-right{position:relative;overflow:hidden}
+/* diagonal split overlay */
+.hero::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background:linear-gradient(108deg,var(--navy3) 52%,transparent 52%);z-index:1;pointer-events:none}
+.hero-bg-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-geo{position:absolute;inset:0;z-index:1}
+.hero h1{font-size:50px;font-weight:900;line-height:1.06;color:#fff;letter-spacing:-1.5px;margin-bottom:14px;text-transform:uppercase;position:relative;z-index:2}
+.hero h1 span{color:var(--bluel)}
+.hero-sub{font-size:14.5px;color:rgba(255,255,255,.68);line-height:1.65;margin-bottom:28px;max-width:380px;position:relative;z-index:2}
+.hero-btns{display:flex;gap:12px;margin-bottom:44px;position:relative;z-index:2}
+.hbtn-solid{padding:12px 24px;background:var(--blue);color:#fff;border:none;border-radius:3px;font-size:13.5px;font-weight:700;cursor:pointer;font-family:inherit;display:flex;align-items:center;gap:8px;text-transform:uppercase;letter-spacing:.5px;transition:background .15s}
+.hbtn-solid:hover{background:var(--blue2)}
+.hbtn-solid svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2}
+.hbtn-ghost{padding:12px 24px;background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5);border-radius:3px;font-size:13.5px;font-weight:600;cursor:pointer;font-family:inherit;text-transform:uppercase;letter-spacing:.5px;transition:border-color .15s}
+.hbtn-ghost:hover{border-color:#fff}
+.hero-trust{display:flex;gap:32px;position:relative;z-index:2}
+.ti{display:flex;flex-direction:column;align-items:center;gap:5px}
+.ti svg{width:30px;height:30px;stroke:rgba(255,255,255,.78);fill:none;stroke-width:1.4}
+.ti-l{font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:rgba(255,255,255,.78);text-align:center}
+.ti-s{font-size:9.5px;color:rgba(255,255,255,.4);text-align:center;margin-top:-2px}
+.hero-arr{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.13);border:1.5px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;cursor:pointer;color:#fff;z-index:10}
+.hero-arr svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+.hero-arr.l{left:20px}.hero-arr.r{right:20px}
+
+/* ── SHOP STRIP ── */
+.shop-strip{background:#fff;border-bottom:1px solid var(--borderl)}
+.shop-grid{display:grid;grid-template-columns:repeat(5,1fr);border-left:1px solid var(--borderl)}
+.sc{border-right:1px solid var(--borderl);border-bottom:1px solid var(--borderl);padding:18px 18px 22px;cursor:pointer;background:#fff;display:flex;flex-direction:column;min-height:210px}
+.sc:hover{background:var(--bg)}
+.sc-title{font-size:13px;font-weight:800;color:var(--navy);margin-bottom:3px;letter-spacing:.2px}
+.sc-link{font-size:11.5px;color:var(--blue);font-weight:600;display:flex;align-items:center;gap:3px}
+.sc-link svg{width:10px;height:10px;stroke:currentColor;fill:none;stroke-width:2.5}
+.sc-img{flex:1;display:flex;align-items:flex-end;justify-content:center;padding-top:8px;overflow:hidden;position:relative;min-height:130px}
+.sc-img img{max-height:130px;width:auto;max-width:100%;object-fit:contain;position:relative;z-index:1}
+.sc-img .ph{width:100%;height:100%;background:var(--bg2);border-radius:4px;display:flex;align-items:center;justify-content:center;color:var(--subtle);font-size:11px}
+
+/* ── TRANSFORM YOUR SPACE ── */
+.tys{padding:52px 40px 56px;background:#fff}
+.tys-head{text-align:center;margin-bottom:8px}
+.tys-head h2{font-size:34px;font-weight:900;letter-spacing:-1px;color:var(--navy);text-transform:uppercase;display:inline}
+.tys-head h2 span{color:var(--blue)}
+.tys-sub{text-align:center;font-size:14.5px;color:var(--muted);margin-bottom:30px}
+.ind-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.ic{position:relative;border-radius:6px;overflow:hidden;cursor:pointer;transition:transform .18s;aspect-ratio:.72}
+.ic:hover{transform:scale(1.025)}
+.ic-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ic-bg.ph{background:var(--navy2);display:flex;align-items:center;justify-content:center;color:var(--subtle);font-size:11px}
+.ic-ov{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.08) 30%,rgba(0,0,0,.76) 100%)}
+.ic-ct{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:16px 12px 18px;text-align:center}
+.ic-icon{margin-bottom:8px;color:rgba(255,255,255,.9)}
+.ic-icon svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.6}
+.ic-title{font-size:14px;font-weight:900;color:#fff;letter-spacing:.6px;text-transform:uppercase;margin-bottom:5px}
+.ic-desc{font-size:11px;color:rgba(255,255,255,.78);line-height:1.45;margin-bottom:12px}
+.ic-btn{padding:7px 16px;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.8);border-radius:3px;font-size:10px;font-weight:700;cursor:pointer;font-family:inherit;letter-spacing:.8px;text-transform:uppercase;transition:all .15s}
+.ic-btn:hover{background:#fff;color:var(--navy)}
+
+/* ── FEATURES STRIP ── */
+.feat-strip{background:#fff;border-top:1px solid var(--borderl);border-bottom:1px solid var(--borderl)}
+.feat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;max-width:1200px;margin:0 auto}
+.feat-item{padding:32px 32px;border-right:1px solid var(--borderl);display:flex;flex-direction:column;gap:12px}
+.feat-item:last-child{border-right:none}
+.feat-icon{width:52px;height:52px;border-radius:50%;border:2px solid var(--borderl);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.feat-icon svg{width:26px;height:26px;stroke:var(--navy);fill:none;stroke-width:1.5}
+.feat-title{font-size:14px;font-weight:800;color:var(--navy);letter-spacing:.2px}
+.feat-desc{font-size:13px;color:var(--muted);line-height:1.55}
+.feat-link{font-size:12.5px;font-weight:700;color:var(--blue);display:flex;align-items:center;gap:4px;margin-top:4px}
+.feat-link svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2.5}
+.feat-divider{width:1px;background:var(--borderl)}
+
+/* ── FEATURED PRODUCTS ── */
+.fp-sec{background:var(--bg);padding:40px 40px 48px}
+.fp-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
+.fp-head h2{font-size:20px;font-weight:800;color:var(--navy);letter-spacing:.2px}
+.fp-showall{font-size:13px;font-weight:700;color:var(--blue);display:flex;align-items:center;gap:4px}
+.fp-showall svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2.5}
+.fp-carousel{position:relative}
+.fp-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.fp-card{background:#fff;border:1px solid var(--borderl);border-radius:6px;overflow:hidden;cursor:pointer;transition:all .18s}
+.fp-card:hover{border-color:var(--blue);transform:translateY(-2px);box-shadow:0 8px 24px rgba(27,58,92,.1)}
+.fp-card-img{height:150px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:var(--bg2);position:relative}
+.fp-card-img img{width:100%;height:100%;object-fit:cover}
+.fp-card-img .ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--subtle);font-size:11px}
+.fp-body{padding:12px 14px 14px}
+.fp-name{font-size:12.5px;font-weight:700;color:var(--navy);margin-bottom:3px}
+.fp-price{font-size:12px;color:var(--muted)}
+.fp-arr{position:absolute;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;background:#fff;border:1px solid var(--border);display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--muted);box-shadow:0 2px 8px rgba(0,0,0,.1);z-index:5}
+.fp-arr svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+.fp-arr.l{left:-16px}.fp-arr.r{right:-16px}
+
+/* ── EMAIL SIGNUP ── */
+.email-bar{background:var(--navy);padding:26px 40px;display:flex;align-items:center;justify-content:center;gap:28px}
+.email-icon{width:44px;height:44px;border-radius:50%;border:2px solid rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.email-icon svg{width:22px;height:22px;stroke:rgba(255,255,255,.8);fill:none;stroke-width:1.6}
+.email-text{font-size:15px;font-weight:600;color:#fff}
+.email-form{display:flex;gap:0;border-radius:4px;overflow:hidden;flex-shrink:0}
+.email-form input{padding:0 18px;height:42px;border:none;font-size:13.5px;font-family:inherit;width:260px;outline:none;color:var(--text)}
+.email-form input::placeholder{color:var(--subtle)}
+.email-form button{padding:0 26px;height:42px;background:var(--lime);color:#1A2530;border:none;font-size:13px;font-weight:800;cursor:pointer;font-family:inherit;letter-spacing:.5px;text-transform:uppercase;transition:background .15s}
+.email-form button:hover{background:#78b030}
+
+/* ── FOOTER ── */
+.footer{background:#1E2B38;color:#627D93;padding:52px 40px 28px}
+.footer-top{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr 1.4fr;gap:36px;margin-bottom:48px;max-width:1240px;margin-left:auto;margin-right:auto}
+.footer-brand{}
+.footer-logo{margin-bottom:16px}
+.footer-brand p{font-size:13px;color:#506070;line-height:1.7;max-width:230px;margin-bottom:18px}
+.footer-social{display:flex;gap:10px}
+.fsoc{width:32px;height:32px;border-radius:50%;border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .15s}
+.fsoc:hover{border-color:rgba(255,255,255,.35);background:rgba(255,255,255,.06)}
+.fsoc svg{width:15px;height:15px;stroke:#627D93;fill:none;stroke-width:1.8}
+.fcol-title{font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:#8AAEC8;margin-bottom:16px}
+.fcol a{display:block;font-size:13px;color:#506070;margin-bottom:9px;transition:color .15s}
+.fcol a:hover{color:#fff}
+.footer-contact-item{display:flex;align-items:flex-start;gap:9px;margin-bottom:12px;font-size:13px;color:#506070}
+.footer-contact-item svg{width:15px;height:15px;stroke:#5E7FA0;fill:none;stroke-width:1.8;flex-shrink:0;margin-top:1px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.07);padding-top:22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;max-width:1240px;margin:0 auto}
+.footer-bottom p{font-size:12px;color:#3D5468}
+.footer-bottom-links{display:flex;gap:20px}
+.footer-bottom-links a{font-size:12px;color:#3D5468;transition:color .15s}
+.footer-bottom-links a:hover{color:#8AAEC8}
+</style>
+</head>
+<body>
+
+<!-- UTILITY BAR -->
+<div class="ubar">
+  <span>Premium printing, signs &amp; graphics solutions for businesses across the U.S.</span>
+  <div class="ubar-r">
+    <a href="#">About Us</a><a href="#">Resources</a><a href="#">Request a Quote</a><a href="#">Contact Us</a>
+    <div class="ubar-phone"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 015.13 12.72 19.79 19.79 0 012.07 4.11 2 2 0 014.05 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>(262) 784-7200</div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="logo">
+    <img src="http://www.keycompanies.com/wp-content/uploads/2026/02/key_logo_no_tag.png" height="54" alt="Key Companies"
+      onerror="this.style.display='none';document.getElementById('logo-fb').style.display='flex'">
+    <div id="logo-fb" style="display:none;align-items:center;gap:9px">
+      <svg class="logo-mark" width="50" height="50" viewBox="0 0 50 50" aria-hidden="true">
+        <polygon points="4,4 28,4 16,19" fill="#2563A8"/>
+        <polygon points="4,4 10,4 40,46 34,46" fill="#1B3A5C"/>
+        <polygon points="4,18 4,29 15,46 21,46" fill="#1B3A5C"/>
+        <polygon points="4,33 4,46 11,46" fill="#8AAEC8"/>
+      </svg>
+      <div style="display:flex;flex-direction:column;line-height:1">
+        <span style="font-size:26px;font-weight:900;letter-spacing:2px;color:#1B3A5C">KEY</span>
+        <span style="font-size:10px;font-weight:700;letter-spacing:3.5px;color:#1B3A5C;text-transform:uppercase;margin-top:2px">COMPANIES</span>
+      </div>
+    </div>
+  </div>
+  <div class="navlinks">
+    <div class="ni">SHOP PRODUCTS<svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></div>
+    <div class="ni">PRINT<svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></div>
+    <div class="ni">SIGNS<svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></div>
+    <div class="ni">GRAPHICS<svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></div>
+    <div class="ni">INDUSTRIES<svg viewBox="0 0 10 6"><path d="M1 1l4 4 4-4"/></svg></div>
+    <div class="ni">DESIGN SERVICES</div>
+    <div class="ni cta">TRANSFORM YOUR SPACE</div>
+  </div>
+  <div class="nav-icons">
+    <div class="nicon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
+    <div class="nicon"><svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+    <div class="nicon" style="position:relative"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg><div class="cart-badge">0</div></div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero-section">
+  <!-- AI-generated image fills right panel -->
+  <div class="hero-left">
+    <h1>Bringing Your<br>Brand <span>To Life.</span></h1>
+    <p class="hero-sub">Premium printing, signage &amp; graphics solutions backed by expert service and quality you can trust.</p>
+    <div class="hero-btns">
+      <button class="hbtn-solid"><svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>SHOP PRODUCTS</button>
+      <button class="hbtn-ghost">REQUEST A QUOTE</button>
+    </div>
+    <div class="hero-trust">
+      <div class="ti"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><div class="ti-l">Fast Turnaround</div><div class="ti-s">On time, every time.</div></div>
+      <div class="ti"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div class="ti-l">Premium Quality</div><div class="ti-s">Built to last. Guaranteed.</div></div>
+      <div class="ti"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 015.13 12.72 19.79 19.79 0 012.07 4.11 2 2 0 014.05 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg><div class="ti-l">Expert Support</div><div class="ti-s">We're here to help.</div></div>
+      <div class="ti"><svg viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg><div class="ti-l">Nationwide Shipping</div><div class="ti-s">Reliable. Secure. Fast.</div></div>
+    </div>
+  </div>
+  <div class="hero-right" id="hero-right">
+    <!-- Hero image injected here -->
+    <img id="hero-img" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:none" alt="Key Companies branded vehicle">
+    <div id="hero-img-ph" style="position:absolute;inset:0;background:var(--navy2);display:flex;align-items:center;justify-content:center;color:#4A7FA0;font-size:13px">Generating hero image…</div>
+  </div>
+  <div class="hero-arr l"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></div>
+  <div class="hero-arr r"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></div>
+</section>
+
+<!-- SHOP TILES -->
+<section class="shop-strip">
+  <div class="shop-grid" id="shopGrid"></div>
+</section>
+
+<!-- TRANSFORM YOUR SPACE -->
+<section class="tys">
+  <div class="tys-head"><h2>Transform <span>Your Space</span></h2></div>
+  <p class="tys-sub">Explore solutions by industry and see how our print, signs and graphics bring spaces to life.</p>
+  <div class="ind-grid" id="indGrid"></div>
+</section>
+
+<!-- FEATURES STRIP -->
+<div class="feat-strip">
+  <div class="feat-grid">
+    <div class="feat-item">
+      <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z"/></svg></div>
+      <div>
+        <div class="feat-title">Design Services</div>
+        <div class="feat-desc">Expert design to bring your vision to life.</div>
+        <div class="feat-link">LEARN MORE <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+    </div>
+    <div class="feat-item">
+      <div class="feat-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+      <div>
+        <div class="feat-title">Easy Online Ordering</div>
+        <div class="feat-desc">Our web-to-print platform makes ordering simple.</div>
+        <div class="feat-link">SHOP NOW <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+    </div>
+    <div class="feat-item">
+      <div class="feat-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+      <div>
+        <div class="feat-title">Volume Discounts</div>
+        <div class="feat-desc">Save more on larger orders.</div>
+        <div class="feat-link">LEARN MORE <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+    </div>
+    <div class="feat-item">
+      <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 015.13 12.72 19.79 19.79 0 012.07 4.11 2 2 0 014.05 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+      <div>
+        <div class="feat-title">Dedicated Support</div>
+        <div class="feat-desc">Real people. Real answers. Real fast.</div>
+        <div class="feat-link">CONTACT US <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FEATURED PRODUCTS -->
+<section class="fp-sec">
+  <div class="fp-head">
+    <h2>Featured Products</h2>
+    <div class="fp-showall">SHOP ALL PRODUCTS <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+  </div>
+  <div class="fp-carousel">
+    <div class="fp-arr l"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></div>
+    <div class="fp-grid" id="fpGrid"></div>
+    <div class="fp-arr r"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></div>
+  </div>
+</section>
+
+<!-- EMAIL SIGNUP -->
+<div class="email-bar">
+  <div class="email-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+  <div class="email-text">Stay inspired. Get special offers &amp; product updates.</div>
+  <div class="email-form">
+    <input type="email" placeholder="Enter your email">
+    <button>SUBSCRIBE</button>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <img src="http://www.keycompanies.com/wp-content/uploads/2026/02/key_logo_no_tag.png" height="44" alt="Key Companies"
+          onerror="this.style.display='none';document.getElementById('foot-logo-fb').style.display='flex'">
+        <div id="foot-logo-fb" style="display:none;align-items:center;gap:7px">
+          <svg width="38" height="38" viewBox="0 0 50 50" aria-hidden="true">
+            <polygon points="4,4 28,4 16,19" fill="#2563A8"/>
+            <polygon points="4,4 10,4 40,46 34,46" fill="#fff"/>
+            <polygon points="4,18 4,29 15,46 21,46" fill="#fff"/>
+            <polygon points="4,33 4,46 11,46" fill="#8AAEC8"/>
+          </svg>
+          <div style="display:flex;flex-direction:column;line-height:1">
+            <span style="font-size:20px;font-weight:900;letter-spacing:2px;color:#fff">KEY</span>
+            <span style="font-size:8px;font-weight:700;letter-spacing:3px;color:#8AAEC8;text-transform:uppercase;margin-top:2px">COMPANIES</span>
+          </div>
+        </div>
+      </div>
+      <p>Your trusted partner for printing, signs and graphics solutions. Built on quality. Focused on you.</p>
+      <div class="footer-social">
+        <div class="fsoc"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></div>
+        <div class="fsoc"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div>
+        <div class="fsoc"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+      </div>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Shop</div>
+      <a href="#">All Products</a>
+      <a href="#">New Products</a>
+      <a href="#">Popular Products</a>
+      <a href="#">On Sale</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Solutions</div>
+      <a href="#">Print</a>
+      <a href="#">Signs</a>
+      <a href="#">Graphics</a>
+      <a href="#">Design Services</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Company</div>
+      <a href="#">About Us</a>
+      <a href="#">Careers</a>
+      <a href="#">Blog</a>
+      <a href="#">Sustainability</a>
+      <a href="#">Contact Us</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Help</div>
+      <a href="#">FAQs</a>
+      <a href="#">Ordering &amp; Shipping</a>
+      <a href="#">Artwork Guidelines</a>
+      <a href="#">Contact Us</a>
+      <br>
+      <div class="fcol-title" style="margin-top:8px">Contact Us</div>
+      <div class="footer-contact-item"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 015.13 12.72 19.79 19.79 0 012.07 4.11 2 2 0 014.05 2h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>(262) 784-7200</div>
+      <div class="footer-contact-item"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>info@keycompanies.com</div>
+      <div class="footer-contact-item"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>195 East Livingston Ave<br>Columbus OH 43215</div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2024 Key Companies. All rights reserved.</p>
+    <div class="footer-bottom-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms &amp; Conditions</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── Image generation via Anthropic API ─────────────────────────────────
+async function genImage(prompt) {
+  try {
+    const r = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        model: 'claude-sonnet-4-6',
+        max_tokens: 8000,
+        messages: [{ role: 'user', content:
+          `Create an extremely detailed, photorealistic SVG image (600x420 pixels) of the following scene. Use complex gradients, realistic lighting, shadows, detailed shapes, and lifelike colors. Make it look as close to a real photograph as possible — not an illustration or cartoon. Include fine details, textures, perspective, and depth. NO placeholder text, no labels, no captions.\n\nScene: ${prompt}\n\nReturn ONLY the raw SVG code starting with <svg, nothing else.`
+        }]
+      })
+    });
+    const d = await r.json();
+    const text = d?.content?.[0]?.text || '';
+    const m = text.match(/<svg[\s\S]*<\/svg>/i);
+    return m ? m[0] : null;
+  } catch(e) { return null; }
+}
+
+function svgToDataUrl(svg) {
+  const blob = new Blob([svg], { type: 'image/svg+xml' });
+  return URL.createObjectURL(blob);
+}
+
+function setImgFromSvg(svg, imgEl, phEl) {
+  if (!svg) return;
+  const url = svgToDataUrl(svg);
+  imgEl.src = url;
+  imgEl.style.display = 'block';
+  if (phEl) phEl.style.display = 'none';
+}
+
+// ── Data ────────────────────────────────────────────────────────────────
+const SHOP = [
+  { id:'bizcard',    title:'Business Cards',   prompt:'Stack of premium gloss business cards fanned out on white marble surface. Dark navy blue cards with crisp white typography and a geometric logo. Professional studio product photography, extreme shallow depth of field, soft side lighting.' },
+  { id:'banner',     title:'Banners',          prompt:'Retractable banner stand with a large printed navy blue banner reading YOUR BRAND in bold white letters, standing on grass outdoors in daylight. The stand has a silver base. Professional product photo, full background visible.' },
+  { id:'yardsign',   title:'Yard Signs',       prompt:'Corrugated plastic yard sign on metal H-stakes planted in bright green lawn grass. White sign with navy blue header bar and bold OPEN HOUSE text, small logo bottom corner. Sunny suburban yard, realistic photo.' },
+  { id:'vehiclegfx', title:'Vehicle Graphics', prompt:'Modern white cargo van parked on asphalt with a professional vehicle wrap graphic. Navy blue and electric blue swoosh design on the sides, company name KEY printed in white. Overcast sky, parked in parking lot, photorealistic.' },
+  { id:'apparel',    title:'Apparel',          prompt:'Dark navy blue polo shirt product photo on pure white background. Small embroidered white logo on the left chest pocket area. Perfectly pressed and photographed flat lay style with soft studio lighting.' },
+];
+
+const INDS = [
+  { id:'retail',     title:'Retail',      desc:'Create impactful in-store experiences that drive sales.',    btn:'Explore Retail',
+    prompt:'Modern retail clothing store interior. A large impactful red SALE promotional sign on a white wall. Dramatic overhead spotlights. Clothing racks with garments. A customer browsing in the background. Cinematic interior photograph, bokeh effect.' },
+  { id:'corporate',  title:'Corporate',   desc:'Elevate your brand and professional environment.',           btn:'Explore Corporate',
+    prompt:'Modern corporate office conference room interior with a large branded environmental wall graphic. Floor-to-ceiling windows showing a city skyline. Sleek conference table with chairs. Professional architectural interior photography, natural light and artificial lighting.' },
+  { id:'healthcare', title:'Healthcare',  desc:'Clear communication that builds trust.',                     btn:'Explore Healthcare',
+    prompt:'Clean bright hospital corridor with professional wayfinding signage. Blue and white directional signs on the walls. Polished reflective floors. Empty hallway, very clinical and clean. Healthcare interior photography with overhead fluorescent lighting.' },
+  { id:'education',  title:'Education',   desc:'Inspire students and strengthen your brand.',                btn:'Explore Education',
+    prompt:'School stairwell with a large motivational wall mural reading BELIEVE ACHIEVE SUCCEED in bold white text on a dark navy blue background. Students walking on the stairs. Architectural interior photography.' },
+  { id:'hospitality',title:'Hospitality', desc:'Make every guest experience memorable.',                     btn:'Explore Hospitality',
+    prompt:'Upscale restaurant interior at night. Exposed brick walls, warm Edison bulb pendant lights, wooden tables. A branded wall sign in a frame reading GOOD FOOD GOOD MOOD. Dark moody ambiance, bokeh background, cinematic photography.' },
+];
+
+const FP = [
+  { id:'coroplast', name:'Coroplast Signs',  price:'From $12.50', prompt:'Corrugated plastic yard sign product photo on white background, navy blue design with KEY COMPANIES logo, professional studio photography.' },
+  { id:'canvas',    name:'Canvas Prints',    price:'From $45.00', prompt:'Large canvas print showing a beautiful mountain landscape photo, stretched on wooden frame, leaning against white wall, gallery style product photo.' },
+  { id:'custban',   name:'Custom Banners',   price:'From $18.00', prompt:'Custom vinyl banner hanging on display, bold GRAND OPENING text in gold on dark navy background, professional product photo on white.' },
+  { id:'wingfx',    name:'Window Graphics',  price:'From $35.00', prompt:'Large format window graphic on a glass storefront, bold text YOUR BRAND YOUR STORY in white on a dark tinted film. Exterior photo, street view.' },
+  { id:'tshirt',    name:'T-Shirts',         price:'From $15.00', prompt:'Navy blue crew neck t-shirt flat lay on white background, white KEY COMPANIES logo printed on chest, clean apparel product photo.' },
+  { id:'bcfp',      name:'Business Cards',   price:'From $19.00', prompt:'Premium business cards scattered on a dark surface, navy and white design, glossy finish, professional product photography close-up.' },
+];
+
+// ── Build skeleton HTML ──────────────────────────────────────────────
+document.getElementById('shopGrid').innerHTML = SHOP.map(s => `
+  <div class="sc">
+    <div class="sc-title">${s.title}</div>
+    <div class="sc-link">Shop Now <svg viewBox="0 0 10 10"><path d="M2 5h6M5 2l3 3-3 3"/></svg></div>
+    <div class="sc-img"><div class="ph" id="ph-${s.id}" style="width:100%;height:100%;background:var(--bg2);border-radius:4px;display:flex;align-items:center;justify-content:center;color:var(--subtle);font-size:10px">Generating…</div></div>
+  </div>`).join('');
+
+document.getElementById('indGrid').innerHTML = INDS.map(i => `
+  <div class="ic" id="ic-${i.id}">
+    <div class="ic-bg ph" id="ib-${i.id}">Generating…</div>
+    <div class="ic-ov"></div>
+    <div class="ic-ct">
+      <div class="ic-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/></svg></div>
+      <div class="ic-title">${i.title}</div>
+      <div class="ic-desc">${i.desc}</div>
+      <button class="ic-btn">${i.btn}</button>
+    </div>
+  </div>`).join('');
+
+document.getElementById('fpGrid').innerHTML = FP.map(p => `
+  <div class="fp-card">
+    <div class="fp-card-img"><div class="ph" id="ph-fp-${p.id}" style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:var(--subtle);font-size:10px">Generating…</div></div>
+    <div class="fp-body">
+      <div class="fp-name">${p.name.toUpperCase()}</div>
+      <div class="fp-price">${p.price}</div>
+    </div>
+  </div>`).join('');
+
+// ── Helper: inject SVG as background into a container ────────────────
+function injectSvgImg(svg, containerId, isBackground) {
+  if (!svg) return;
+  const el = document.getElementById(containerId);
+  if (!el) return;
+  const url = svgToDataUrl(svg);
+  if (isBackground) {
+    // For industry cards — replace placeholder, insert as <img>
+    const img = document.createElement('img');
+    img.src = url;
+    img.className = 'ic-bg';
+    img.alt = '';
+    el.replaceWith(img);
+  } else {
+    // For shop/fp — insert as <img> inside placeholder
+    const img = document.createElement('img');
+    img.src = url;
+    img.style.cssText = 'max-height:130px;width:auto;max-width:100%;object-fit:contain';
+    const ph = document.getElementById(containerId);
+    if (ph) ph.replaceWith(img);
+  }
+}
+
+// ── Sequential generation ────────────────────────────────────────────
+(async () => {
+  // Hero
+  const heroSvg = await genImage('Professional photo of Key Companies building exterior with a branded SUV vehicle parked in front. The building has large KEY COMPANIES signage on a dark grey modern facade. The SUV has a navy blue and white vehicle wrap with geometric graphic design and company logo. Blue sky with clouds in background. Real estate/corporate exterior photography style.');
+  if (heroSvg) {
+    const url = svgToDataUrl(heroSvg);
+    const img = document.getElementById('hero-img');
+    const ph = document.getElementById('hero-img-ph');
+    img.src = url; img.style.display = 'block';
+    if (ph) ph.style.display = 'none';
+  }
+
+  // Shop tiles
+  for (const s of SHOP) {
+    const svg = await genImage(s.prompt);
+    if (svg) injectSvgImg(svg, 'ph-'+s.id, false);
+  }
+
+  // Industry cards
+  for (const i of INDS) {
+    const svg = await genImage(i.prompt);
+    if (svg) injectSvgImg(svg, 'ib-'+i.id, true);
+  }
+
+  // Featured products
+  for (const p of FP) {
+    const svg = await genImage(p.prompt);
+    if (svg) injectSvgImg(svg, 'ph-fp-'+p.id, false);
+  }
+})();
+</script>
+</body>
+</html>
